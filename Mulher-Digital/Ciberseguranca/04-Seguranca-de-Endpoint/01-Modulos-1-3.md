@@ -1,86 +1,56 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=Engenharia%20Social%20e%20Malware&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=M%C3%B3dulo%20de%20Seguran%C3%A7a%20%7C%20Forma%C3%A7%C3%A3o%20Mulher%20Digital&descAlignY=55&descSize=20&descColor=E8B4A0&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=Seguran%C3%A7a%20de%20Endpoint&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=M%C3%B3dulos%201%20ao%203%20%7C%20Forma%C3%A7%C3%A3o%20Mulher%20Digital&descAlignY=55&descSize=20&descColor=E8B4A0&animation=fadeIn" width="100%" />
 
-<img src="https://img.shields.io/badge/Ciberseguran%C3%A7a-2D1B2E?style=for-the-badge&logo=shield&logoColor=E8B4A0" />
-<img src="https://img.shields.io/badge/Hacking_Humano-2D1B2E?style=for-the-badge&logo=hackerone&logoColor=E8B4A0" />
-<img src="https://img.shields.io/badge/Defesa_NOC-2D1B2E?style=for-the-badge&logo=kali-linux&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Cisco_Academy-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Amea%C3%A7as_e_Portas-2D1B2E?style=for-the-badge&logo=shield&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Trilha_Mulher_Digital-2D1B2E?style=for-the-badge&logo=gitbook&logoColor=E8B4A0" />
 
 </div>
 
 <br>
 
 ## 📌 Visão Geral
-Documentação focada na compreensão das principais ameaças lógicas (Vírus e Worms) e nas táticas de Engenharia Social ("Hacking Humano") utilizadas para contornar defesas técnicas através da manipulação de pessoas. Inclui a confecção de um Pôster de Conscientização de Segurança.
+Um guia direto sobre como identificar ameaças que miram os dispositivos finais (endpoints) e os próprios usuários, além de entender a lógica real por trás das portas TCP/UDP em serviços essenciais como FTP, DHCP e DNS.
 
 ---
 
-## 🦠 Malware: O Código Malicioso
+## 📝 A "Rede de Papel" (Entendendo a Lógica)
 
-Malware (*Malicious* + *Software*) é o termo genérico para qualquer programa criado para se infiltrar, causar danos, roubar dados ou extorquir.
+### 1. Ameaças e Perfis de Ataque
+- 🧑‍💼 **Ameaça Interna (*Insider Threat*):** Parte de quem já tem acesso legítimo. Pode ser **Malicioso** (rouba/sabota de propósito), **Negligente** (erra por descuido, como clicar em phishing) ou **Infiltrado** (teve a conta roubada por um invasor).
+- 👀 **Shoulder Surfing (Surf de Ombro):** Espiar a tela ou o teclado de alguém em local público. Mitigado com filtro de privacidade, conscientização e MFA.
+- 🎭 **Falsificação de Identidade (*Impersonation*):** Criar um perfil falso (ex: recrutadora no LinkedIn) para ganhar confiança e aplicar golpes.
+- 🐋 **Whaling:** Uma forma de *phishing* altamente direcionada a alvos de alto valor (executivos, diretores ou financeiro).
 
-### 1. A Diferença Clássica: Vírus x Worm
+### 2. Extra / Complemento CCST: Atores de Ameaça e Defesa de Endpoint
+- **Atores de Ameaça:** Além de ameaças internas, há os **Script Kiddies** (usam ferramentas prontas sem conhecimento profundo), **Cibercriminosos** (foco financeiro), **Hacktivistas** (motivação política/social) e **Estados-Nação** (espionagem ou sabotagem patrocinada).
+- **Antivírus Tradicional vs. EDR:** O antivírus comum busca assinaturas conhecidas. O **EDR** (*Endpoint Detection and Response*) monitora o comportamento em tempo real para detectar e responder a ameaças mais silenciosas.
 
-| Característica | 📎 VÍRUS | 🐛 WORM (Verme) |
+### 3. Por que o Endpoint Vira Porta de Entrada?
+Quando um usuário instala um programa qualquer com conta de administrador, um malware (como Cavalo de Troia ou Spyware) pode entrar na rede de forma silenciosa.
+- **3 controles básicos:** Remover direitos de administrador local, usar lista de permissões de aplicativos (*allowlisting*) e implantar EDR.
+- **Segmentação salva o dia:** Em uma rede hierárquica com VLANs, o ataque entra na **Camada de Acesso**, mas é bloqueado na **Camada de Distribuição** antes de atingir o núcleo (*Core*).
+
+---
+
+## ⚙️ A Prática (Portas e Leitura de Cenários)
+
+Não basta decorar o número da porta — é preciso entender **o que está acontecendo** na comunicação:
+
+| Serviço | Portas / Transporte | A Lógica Prática |
 | :--- | :--- | :--- |
-| **O que é?** | Fragmento de código que se "esconde" em outro arquivo. | Um programa independente e completo. |
-| **Precisa de Hospedeiro?** | **SIM**. Depende de um arquivo legítimo (ex: `.exe`, `.docx`). | **NÃO**. É autônomo. |
-| **Como se espalha?** | Através do compartilhamento de arquivos infectados. | Aproveita falhas de segurança e varreduras de rede para se propagar sozinho. |
-| **Como Inicia?** | Precisa que o **usuário execute** (clique) no arquivo. | É automático, não precisa de ação humana. |
-| **Caso Clássico** | *ILOVEYOU* (2000) - Via anexo de e-mail. | *WannaCry* (2017) - Ransomware que usou falhas do Windows. |
-
-### 2. Sinais de Infecção (Visão NOC)
-- ⚠️ Processamento de CPU anormal e extrema lentidão.
-- ⚠️ Arquivos ocultos, modificados ou inacessíveis (Ransomware).
-- ⚠️ Tráfego de rede suspeito (Worms buscando novas vítimas).
-
----
-
-## 🎭 Engenharia Social (O Hacking Humano)
-
-A arte de manipular pessoas para que revelem informações confidenciais ou realizem ações não autorizadas (como abrir uma porta ou instalar um malware). É contornar o firewall através da ingenuidade humana.
-
-### As Principais Técnicas
-
-- 🎣 **Phishing:** O Golpe do E-mail Falso. E-mails fraudulentos, fingindo ser de entidades confiáveis, enviados em massa para roubar credenciais.
-- 🚶 **Tailgating (Carona Física):** Seguir de perto um funcionário autorizado para entrar em áreas restritas (salas de servidores, escritórios) sem possuir credencial.
-- 🧲 **Isca (Baiting):** Deixar dispositivos físicos (como pendrives USB) em locais estratégicos para que uma vítima curiosa o conecte à rede da empresa.
-
----
-
-## 🎨 Projeto Prático: Pôster de Conscientização
-
-Como parte do laboratório, desenvolvi um material visual para conscientização interna focando na ameaça do **Phishing**. 
-
-- **Objetivo:** Educar colaboradores em áreas de alta circulação (copas, recepção e elevadores).
-- **Protocolo de Prevenção:**
-  1. Verificar sempre o remetente real (não apenas o nome).
-  2. Desconfiar de senso de urgência e pânico.
-  3. Não clicar em links suspeitos ou plugar USBs desconhecidos.
-  4. Na dúvida, sempre relatar ao setor de TI.
-
-<br>
-<div align="center">
-
-  <p><b>Poster 1: Fundamentos de Engenharia Social e Vetores de Manipulação</b></p>
-  <img width="380" alt="Pôster Engenharia Social" src="https://github.com/user-attachments/assets/72885b96-22c8-40e5-807a-5346b5bb0293" />
-  <br><br>
-  <p><b>Poster 2: Anatomia e Prevenção contra Ataques de Phishing</b></p>
-  <img width="480" alt="Pôster Engenharia Social - Phishing" src="https://github.com/user-attachments/assets/5b19a3f4-fbd1-4717-8920-b65d2b8ede1c" />
-  <br><br>
-  <p><i>Projeto de conscientização desenvolvido para a Formação Mulher Digital</i></p>
-
-</div>
-
-<br>
+| **FTP** | `20` e `21` (**TCP**) | **Duas portas, duas funções:** Porta `21` (controle/comandos/login) e Porta `20` (transferência dos dados). Usa TCP para não corromper arquivos. |
+| **DHCP** | `67` e `68` (**UDP**) | **Duas portas, dois participantes:** Porta `67` (servidor recebe pedidos) e Porta `68` (cliente recebe respostas). Segue o processo **D.O.R.A.** (*Discover, Offer, Request, Acknowledge*). |
+| **DNS** | `53` (**UDP** ou **TCP**) | **Uma porta, dois transportes:** Usa **UDP 53** para consultas rápidas no dia a dia e **TCP 53** em tarefas pesadas (sincronização/cópia de tabelas entre servidores DNS). |
 
 ---
 
 ## 💡 Minha Visão (Resumo NOC)
 
-> O mais interessante de estudar Engenharia Social e Malwares é perceber que o elo mais fraco de qualquer arquitetura de segurança quase sempre é o ser humano. Não adianta ter o melhor firewall e a rede mais segmentada se um colaborador clica em um Phishing ou permite um Tailgating na porta do escritório.
+> O grande "clique" desse módulo foi parar de decorar portas como uma lista solta e passar a ler o **contexto da comunicação**. Saber que o DHCP usa UDP nas portas 67/68 em broadcast porque a máquina ainda não tem IP — e que o DNS troca de UDP para TCP quando precisa sincronizar tabelas — deixa o monitoramento e o *troubleshooting* muito mais lógicos.
 >
-> Entender a diferença estrutural entre um Vírus (que precisa de um "empurrãozinho" do usuário para infectar) e um Worm (que se espalha sozinho como um incêndio pela rede explorando portas abertas) muda completamente a forma como abordamos o monitoramento e a mitigação de um incidente na rotina de operações. A segurança moderna exige não apenas ferramentas potentes, mas processos bem definidos e, acima de tudo, educação constante da equipe!
+> Além disso, entender que uma falha no endpoint (como privilégio de administrador desnecessário) pode virar ponto de entrada para um incidente inteiro mostra na prática por que **Privilégio Mínimo**, **segmentação por VLANs** e **EDR** trabalham juntos para manter a operação segura e disponível.
 
 <br>
 
