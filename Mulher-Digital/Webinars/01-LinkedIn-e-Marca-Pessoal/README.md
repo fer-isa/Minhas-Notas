@@ -1,77 +1,80 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=220&section=header&text=LinkedIn%20e%20Marca%20Pessoal&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=Webinar%2001%20%7C%20Cris%20Mano%20(Kyndryl)&descAlignY=55&descSize=20&descColor=58A6FF&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=LinkedIn%20e%20Marca%20Pessoal&fontSize=46&fontColor=FFFFFF&fontAlignY=35&desc=Webinar%20com%20Cris%20Mano%20(Kyndryl)%20%7C%20Mulher%20Digital&descAlignY=55&descSize=19&descColor=E8B4A0&animation=fadeIn" width="100%" />
 
-<img src="https://img.shields.io/badge/Palestrante-Cris_Mano-161B22?style=for-the-badge&logo=target&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Plataforma-LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Trilha_Mulher_Digital-161B22?style=for-the-badge&logo=gitbook&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/LinkedIn-2D1B2E?style=for-the-badge&logo=linkedin&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Marca_Pessoal-2D1B2E?style=for-the-badge&logo=target&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Trilha_Mulher_Digital-2D1B2E?style=for-the-badge&logo=gitbook&logoColor=E8B4A0" />
 
 </div>
 
 <br>
 
 ## 📌 Visão Geral
-Anotações estruturadas do Webinar 01 da Formação Mulher Digital, conduzido por **Cris Mano** (Diretora de Marketing para a América Latina na Kyndryl). O encontro detalha a construção da persona digital, estratégias de posicionamento para transição de carreira, o funcionamento prático do algoritmo do LinkedIn e o uso consciente de IA para fortalecer a narrativa profissional.
+Resumo estruturado do webinar sobre **LinkedIn e Construção de Persona Digital**, conduzido por **Cris Mano** (Diretora de Marketing para a América Latina na Kyndryl, com mais de 20 anos de experiência em marketing B2B, estratégia de marca e transformação digital). O foco é mostrar como transformar o perfil em uma vitrine estratégica, autêntica e alinhada à transição para a área de tecnologia e cibersegurança.
 
 ---
 
-## 🧭 Persona Digital: Existir com Intencionalidade
-
-* 🔍 **A primeira impressão é online:** Recrutadores e gestores pesquisam o perfil de um candidato antes da primeira entrevista técnica para checar se a narrativa do currículo bate com a presença digital.
-* 🪞 **Alinhamento real vs. digital:** A persona digital não é um personagem inventado, mas a projeção autêntica de competências, interesses e valores.
-* 🗣️ **Conte sua própria história:** Se você não gera conteúdo sobre seus estudos e conquistas, os mecanismos de busca mostram apenas registros aleatórios ou o que terceiros dizem sobre você.
-* 🚫 **Autopromoção vs. Compartilhamento:** Construir marca pessoal não é inflar o ego, mas tornar o conhecimento útil para a comunidade. "Conhecimento bom é conhecimento compartilhado".
+## 🧠 1. Por que Existir Digitalmente?
+- **A primeira impressão é online:** Assim como pesquisamos um produto antes de comprar, recrutadores e empresas pesquisam o seu nome no Google e no LinkedIn antes de falar com você.
+- **Persona Digital vs. Quem você é:** Sua presença online precisa ser coerente com quem você é fora das telas. Não se trata de criar um personagem, mas de **contar a própria história do seu jeito**, em vez de deixar que o Google mostre apenas resultados aleatórios.
+- **Marca pessoal não é autopromoção:** É compartilhar conhecimento genuíno. *"Conhecimento guardado na gaveta é conhecimento desperdiçado"* — e você se torna do tamanho daquilo que compartilha.
+- **Síndrome da Impostora no mercado:** Muitas mulheres deixam de se candidatar a vagas por acharem que precisam cumprir 100% dos requisitos (como inglês fluente). O objetivo é mostrar seu **potencial de aprender e contribuir**, sem mentir sobre habilidades.
 
 ---
 
-## 📈 Otimização de Perfil e Métrica SSI
+## 📊 2. O Poder do LinkedIn e o SSI (Social Selling Index)
+- O Brasil é o **3º maior mercado do LinkedIn no mundo** (mais de 100 milhões de usuários), atrás apenas dos EUA e da Índia.
+- **Social Selling Index (SSI):** Pontuação de **1 a 100** oferecida pelo próprio LinkedIn que mede o quão relevante é a sua persona digital e como você se compara a profissionais do mesmo setor.
+  - **Até 40:** Considerado iniciante.
+  - **A partir de 50:** Perfil começa a ganhar relevância real na rede.
+  - *Dica:* Não se assuste com a nota baixa — use como referência para saber onde melhorar (marca pessoal, conexões, engajamento).
 
-O **Social Selling Index (SSI)** do LinkedIn mede a força da presença na plataforma de 1 a 100 com base em 4 pilares: estabelecer marca profissional, localizar pessoas certas, interagir com insights e criar relacionamentos.
+---
 
-| Elemento do Perfil | Orientação Estratégica |
+## 🛠️ 3. Checklist: Construindo o Perfil
+
+| Elemento | Boa Prática |
 | :--- | :--- |
-| **Foto e Imagem de Fundo** | Foto atual e profissional; capa contextualizada com a área-alvo (Cibersegurança, tecnologia ou operações de rede). |
-| **Resumo ("Sobre")** | Apresentação dinâmica e autêntica, focando na trajetória, motivação de carreira e projetos práticos em andamento. |
-| **Experiências Anteriores** | Não apagar o histórico de outras áreas. A experiência prévia comprova maturidade corporativa e responsabilidade. |
-| **Destaques de Conteúdo** | Fixar publicações estratégicas no topo (ex.: anúncio de transição de carreira, projetos de destaque, laboratórios no GitHub). |
-| **Recomendações** | Solicitar depoimentos de professores, mentores e colegas de projetos para validar postura e dedicação técnica. |
+| **Foto de Perfil** | Atualizada e realista (mudou o visual? Atualize a foto). |
+| **Imagem de Fundo (Banner)** | Banner da empresa atual ou uma arte que remeta à área desejada (Cibersegurança / Tecnologia / Mulher Digital). |
+| **Sobre / Resumo** | Não precisa ter 20 anos de carreira — conte como você está se preparando, quais projetos fez e para onde quer ir. |
+| **Experiências Anteriores** | **Nunca apague** experiências de outras áreas para não deixar lacunas ("buracos") na linha do tempo. Use posts e o campo *Sobre* para explicar a transição. |
+| **Destaques (Featured)** | Fixe um post sobre sua transição de carreira, laboratórios do GitHub ou certificados para quem entrar no perfil ver logo de cara. |
+| **Competências e Recomendações** | Preencha palavras-chave da área e peça recomendações não só para gestores, mas também para **professores e mentores**. |
 
 ---
 
-## ⚙️ Dinâmica do Algoritmo e Engajamento
-
-* ✍️ **Postagens originais:** O algoritmo prioriza reflexões e análises autorais em relação a simples reposts sem comentários.
-* 💬 **Consumo ativo vs. passivo:** Apenas curtir não gera relevância. O algoritmo reconhece o usuário quando há comentários com pontos de vista e participação consistente em debates do setor.
-* 🤝 **Expansão qualificada de rede:** Conectar-se com pares em formação, mas buscar ativamente líderes técnicos, CISOs e profissionais atuantes no mercado-alvo (como Fábio Isaguirre e Felipe Prado em cibersegurança).
-* 🌐 **Manutenção de conexões prévias:** Não excluir contatos de áreas anteriores; o algoritmo valoriza redes amplas e a interdisciplinaridade enriquece o perfil.
-
----
-
-## 🤖 Uso de IA e Cuidados com a Marca
-
-* 🛠️ **IA como organizadora, não substituta:** Utilizar ferramentas generativas para estruturar ideias, sugerir abordagens e revisar textos, sem terceirizar o raciocínio ou perder a própria voz.
-* 🎯 **Ajuste de tom de voz:** Alimentar a ferramenta com exemplos do próprio vocabulário para evitar textos artificiais ou com clichês evidentes de IA.
-* 🔒 **Postura corporativa ética:** 
-  * Não expor dados confidenciais de clientes ou empresas.
-  * Não usar o LinkedIn para discussões inflamadas, debates políticos polarizados ou desabafos destrutivos de atendimento.
-  * Posicionar-se com firmeza e denúncia direta contra preconceitos, sem transformar a rede em espaço de conflito improdutivo.
+## ⚙️ 4. Como o Algoritmo e o Networking Funcionam
+- **Consumidor vs. Criador:** Quem entra só para dar *like* não é visto pelo algoritmo. Para aparecer, é preciso **publicar conteúdo original**, **comentar com substância** nos posts de outras pessoas e **repostar adicionando sua própria visão**.
+- **Horários:** Terças e quintas pela manhã costumam ter bom alcance geral, mas o mais importante é **conhecer a sua audiência** (ex.: se sua rede é de estudantes, à noite pode funcionar melhor).
+- **Com quem se conectar:** Não fique apenas em uma bolha — conecte-se com **empresas, profissionais e lideranças (ex.: CISOs)** da área de cibersegurança.
+- **Não faça "limpa" em conexões de outras áreas:** Manter contatos antigos não atrapalha o algoritmo. Apenas adicione novas conexões voltadas ao seu novo objetivo.
+- **Acompanhe referências:** Siga newsletters, hashtags (`#cybersecurity`, `#ai`, `#diversidade`) e veículos do setor para ter repertório constante.
+- **Regra de ouro (O que NÃO fazer):** Nunca exponha dados confidenciais, não entre em discussões/brigas nos comentários e não use o LinkedIn para reclamar de bancos ou empresas. Se vir algo preconceituoso ou impróprio, **denuncie** sem entrar em atrito.
 
 ---
 
-## 💡 Minha Visão (Resumo SOC)
+## 🤖 5. Dicas Extras (IA e Timing de Posts)
+- **Usando IA como aliada:** Use ferramentas como ChatGPT ou Gemini para **organizar suas ideias** e estruturar textos de transição de carreira, mas nunca peça para a IA inventar quem você não é. Dica prática: envie um texto escrito por você e peça para ela manter o seu tom de voz, evitando excesso de emojis genéricos (foguetinhos, setinhas, sóis).
+- **Perdi o timing de um post?** Não tem problema! Você pode resgatar uma conquista antiga usando um **gancho atual** (ex.: comentar uma notícia de hoje e conectar com um projeto ou evento do qual você participou).
 
-> A orientação da Cris Mano sobre **não apagar o passado profissional** encaixa-se diretamente na minha realidade. Minha atuação como Assistente de Projetos de TI não concorre com a Cibersegurança; pelo contrário, agrega controle de SLA, comunicação clara e gestão de demandas à rotina técnica de um SOC.
+---
+
+## 💡 Minha Visão (Resumo Carreira)
+
+> Esse webinar tirou o peso de achar que o LinkedIn é só um "currículo engessado" ou um espaço para quem já é sênior. O ponto mais forte foi entender que **autenticidade e consistência valem mais do que perfeição**: mostrar meus projetos reais, meus estudos no Mulher Digital e o porquê da minha transição já constrói autoridade na rede.
 >
-> A marca pessoal de um analista em formação se constrói documentando a prática: transformar cada simulação no Packet Tracer, análise de pacotes no Wireshark e participação em comunidades em conteúdo útil e acessível. Essa consistência no LinkedIn e no GitHub valida o aprendizado contínuo muito antes da primeira entrevista técnica.
+> O lembrete de **não apagar experiências anteriores** e usar o campo *Destaques* para dar visibilidade à minha jornada em Cibersegurança e Operações de TI encaixa perfeitamente com a forma como venho organizando meu GitHub e meu perfil.
 
 <br>
 
 <div align="center">
-  <a href="../">
-    <img src="https://img.shields.io/badge/⬅_Voltar_para_Webinars-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" />
+  <a href="https://github.com/fer-isa/Minhas-Notas/tree/main/Mulher-Digital/Webinars-e-Eventos">
+    <img src="https://img.shields.io/badge/⬅_Voltar_para_%C3%8Dndice_de_Webinars-2D1B2E?style=for-the-badge&logo=github&logoColor=E8B4A0" />
   </a>
 </div>
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A4365,50:1A365D,100:0B1D3A&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=100&section=footer" width="100%" />
