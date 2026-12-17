@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=220&section=header&text=Gest%C3%A3o%20de%20Contas%20e%20Permiss%C3%B5es&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Contas%20Locais%2C%20Grupos%20de%20Seguran%C3%A7a%20e%20Auditoria%20NTFS%20%7C%20Windows%20Admin%20SOC&descAlignY=55&descSize=16&descColor=58A6FF&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=Gest%C3%A3o%20de%20Contas%20e%20Permiss%C3%B5es&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Contas%20Locais%2C%20Grupos%20de%20Seguran%C3%A7a%20e%20Auditoria%20NTFS%20%7C%20SOC%20Fundamentals&descAlignY=55&descSize=16&descColor=E8B4A0&animation=fadeIn" width="100%" />
 
-<img src="https://img.shields.io/badge/Windows_11-161B22?style=for-the-badge&logo=windows11&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Cisco_NetAcad-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Access_Control-161B22?style=for-the-badge&logo=auth0&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Windows_CLI-161B22?style=for-the-badge&logo=gnubash&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/SOC_Fundamentals-161B22?style=for-the-badge&logo=shield&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/Windows_11-2D1B2E?style=for-the-badge&logo=windows11&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Cisco_NetAcad-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Access_Control-2D1B2E?style=for-the-badge&logo=auth0&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Windows_CLI-2D1B2E?style=for-the-badge&logo=gnubash&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/SOC_Fundamentals-2D1B2E?style=for-the-badge&logo=shield&logoColor=E8B4A0" />
 
 </div>
 
@@ -89,20 +89,18 @@ Compreender os mecanismos fundamentais de controle de acesso, criação de conta
 ---
 
 ## 💡 O Que Aprendi na Prática (Conceitos Técnicos)
-* **Estrutura de ACLs e Herança:** O Windows aplica listas de controle de acesso discricionárias (DACLs) aos diretórios de usuários. Mesmo que o disco esteja na partição raiz `C:`, as subpastas em `C:\Users` quebram a herança aberta para impedir que usuários comuns leiam dados confidenciais de outros colaboradores.
-* **Agilidade Operacional via Linha de Comando:** Compreender a sintaxe dos comandos `net user` e `net localgroup` permite que um operador execute triagens e revogações emergenciais de contas comprometidas em segundos, sem depender da interface gráfica.
-* **Importância de Senhas Fortes e Contas Padrão:** Senhas fracas ou inexistentes viabilizam ataques de força bruta locais ou via SMB/RDP. Manter usuários padrão como regra operacional impede que ameaças executem binários em nível de anel privilegiado do sistema.
+- **Estrutura de ACLs e Herança:** O Windows aplica listas de controle de acesso discricionárias (DACLs) aos diretórios de usuários. Mesmo que o disco esteja na partição raiz `C:`, as subpastas em `C:\Users` quebram a herança aberta para impedir que usuários comuns leiam dados confidenciais de outros colaboradores.
+- **Agilidade Operacional via Linha de Comando:** Compreender a sintaxe dos comandos `net user` e `net localgroup` permite que um operador execute triagens e revogações emergenciais de contas comprometidas em segundos, sem depender da interface gráfica.
+- **Importância de Senhas Fortes e Contas Padrão:** Senhas fracas ou inexistentes viabilizam ataques de força bruta locais ou via SMB/RDP. Manter usuários padrão como regra operacional impede que ameaças executem binários em nível de anel privilegiado do sistema.
 
 ---
-
 ## 🗺️ Evidências da Execução no Sistema
 
 <details open>
-  <summary><b>1. Provisionamento Inicial da Conta de Utilizador Local (Clique para recolher)</b></summary>
+  <summary><b>1. Provisionamento Inicial da Conta de Usuário Local (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <!-- Evidência 1: Captura de tela 2026-09-30 130958.png -->
-    <img width="600" alt="Evidência 1 - Criação do Usuário1"  src="https://github.com/user-attachments/assets/5bbb833c-1b23-4f58-8cc8-1d9b47e014eb" />
+    <img width="600" alt="Evidência 1 - Criação do Usuário1" src="https://github.com/user-attachments/assets/5bbb833c-1b23-4f58-8cc8-1d9b47e014eb" />
     <p><i>Criação da conta local <code>Usuário1</code> sem vínculo com serviços em nuvem.</i></p>
   </div>
 </details>
@@ -111,11 +109,9 @@ Compreender os mecanismos fundamentais de controle de acesso, criação de conta
   <summary><b>2. Bloqueio de Acesso e Auditoria de ACLs Avançadas em C:\Users (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <!-- Evidência 2A: Captura de tela 2026-09-30 131825.png -->
-    <img width="500" alt="Evidência 2A - Bloqueio de Leitura Inicial"  src="https://github.com/user-attachments/assets/ae5aa8d1-aaf8-44fb-8662-8b321b9670ec" />
+    <img width="500" alt="Evidência 2A - Bloqueio de Leitura Inicial" src="https://github.com/user-attachments/assets/ae5aa8d1-aaf8-44fb-8662-8b321b9670ec" />
     <br><br>
-    <!-- Evidência 2B: Captura de tela 2026-09-30 131950.png -->
-    <img width="750" alt="Evidência 2B - Permissões Avançadas NTFS"   src="https://github.com/user-attachments/assets/68912424-3d2b-46fc-97c1-ffc6dc7ce520" />
+    <img width="750" alt="Evidência 2B - Permissões Avançadas NTFS" src="https://github.com/user-attachments/assets/68912424-3d2b-46fc-97c1-ffc6dc7ce520" />
     <p><i>Restrição inicial de leitura na pasta de perfil e validação do Controle Total delegado a <b>SISTEMA</b>, <b>Administradores</b> e ao próprio <b>Usuário1</b>.</i></p>
   </div>
 </details>
@@ -124,8 +120,7 @@ Compreender os mecanismos fundamentais de controle de acesso, criação de conta
   <summary><b>3. Diagnóstico de Restrição de Snap-in no Windows Home (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <!-- Evidência 3: Captura de tela 2026-09-30 132118.png -->
-    <img width="750" alt="Evidência 3 - Bloqueio lusrmgr.msc"   src="https://github.com/user-attachments/assets/85f4a96c-4a5f-48d3-a97c-2ecfb4b0354e" />
+    <img width="750" alt="Evidência 3 - Bloqueio lusrmgr.msc" src="https://github.com/user-attachments/assets/85f4a96c-4a5f-48d3-a97c-2ecfb4b0354e" />
     <p><i>Mensagem do sistema operacional indicando a indisponibilidade do <code>lusrmgr.msc</code> na edição Home.</i></p>
   </div>
 </details>
@@ -134,12 +129,9 @@ Compreender os mecanismos fundamentais de controle de acesso, criação de conta
   <summary><b>4. Associação de Grupos via Interface Gráfica (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <!-- Evidência 4A: Captura de tela 2026-09-30 132245.png -->
-    <img width="500" alt="Evidência 4A - Associação Inicial de Usuário Padrão"  src="https://github.com/user-attachments/assets/80ad6d12-33f7-49d4-ba5e-245650f0cd39" />
+    <img width="500" alt="Evidência 4A - Associação Inicial de Usuário Padrão" src="https://github.com/user-attachments/assets/80ad6d12-33f7-49d4-ba5e-245650f0cd39" />
     <br><br>
-    <!-- Evidência 4B: Captura de tela 2026-09-30 132254.png -->
-    <img width="500" alt="Evidência 4B - Promoção a Administrador via GUI"  src="https://github.com/user-attachments/assets/7dca9cf2-2f8a-499a-8cb5-58ad78568b92" />
-
+    <img width="500" alt="Evidência 4B - Promoção a Administrador via GUI" src="https://github.com/user-attachments/assets/7dca9cf2-2f8a-499a-8cb5-58ad78568b92" />
     <p><i>Inspeção do nível padrão no grupo de <b>Usuários</b> e transição para o grupo de <b>Administradores</b>.</i></p>
   </div>
 </details>
@@ -148,7 +140,6 @@ Compreender os mecanismos fundamentais de controle de acesso, criação de conta
   <summary><b>5. Auditoria e Gestão de Privilégios via Prompt de Comando (CLI) (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <!-- Evidência 5: Captura de tela 2026-09-30 132346.png -->
     <img width="750" alt="Evidência 5 - Auditoria net user Usuário1" src="https://github.com/user-attachments/assets/57d2cae0-c2d0-47ec-82e7-25b21c563a24" />
     <p><i>Saída do utilitário <code>net user</code> validando parâmetros da conta e filiação ao grupo <code>*Administradores</code>.</i></p>
   </div>
@@ -158,11 +149,9 @@ Compreender os mecanismos fundamentais de controle de acesso, criação de conta
   <summary><b>6. Despromoção de Privilégios e Exclusão Segura da Conta (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <!-- Evidência 6A: Captura de tela 2026-09-30 132444.png -->
-    <img width="750" alt="Evidência 6A - Remoção do Grupo de Administradores"  src="https://github.com/user-attachments/assets/4bc2e4d6-60cf-4ae6-87f3-9a98d37d998e" />
+    <img width="750" alt="Evidência 6A - Remoção do Grupo de Administradores" src="https://github.com/user-attachments/assets/4bc2e4d6-60cf-4ae6-87f3-9a98d37d998e" />
     <br><br>
-    <!-- Evidência 6B: Captura de tela 2026-09-30 132522.png -->
-    <img width="750" alt="Evidência 6B - Exclusão Definitiva net user /delete"  src="https://github.com/user-attachments/assets/29aa6988-ac87-4cc1-9a66-2aed863aff40" />
+    <img width="750" alt="Evidência 6B - Exclusão Definitiva net user /delete" src="https://github.com/user-attachments/assets/29aa6988-ac87-4cc1-9a66-2aed863aff40" />
     <p><i>Revogação administrativa com <code>net localgroup Administradores Usuário1 /delete</code> e eliminação do usuário de testes via <code>net user Usuário1 /delete</code>.</i></p>
   </div>
 </details>
@@ -170,7 +159,7 @@ Compreender os mecanismos fundamentais de controle de acesso, criação de conta
 ---
 
 ## 📚 Referência Técnica: Roteiro Oficial do Laboratório (Cisco NetAcad)
-> ℹ️ Esta secção resume o guião oficial "Laboratório - Criar contas de usuário" e serve como **referência técnica**, não como relato do que foi executado.
+> ℹ️ Esta seção resume o roteiro oficial "Laboratório - Criar contas de usuário" e serve como **referência técnica**, não como relato do que foi executado.
 
 <details>
   <summary><b>📋 Resumo do Roteiro Oficial (Clique para expandir)</b></summary>
@@ -195,8 +184,8 @@ Compreender os mecanismos fundamentais de controle de acesso, criação de conta
 ---
 
 <div align="center">
-  <a href="https://github.com/fer-isa/Minhas-Notas/tree/main/Mulher-Digital/Ciberseguranca">
-    <img src="https://img.shields.io/badge/⬅_Voltar_para_Índice_de_Cibersegurança-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" />
+  <a href="https://github.com/fer-isa/Minhas-Notas/tree/main/Laboratorios/Mulher-Digital">
+    <img src="https://img.shields.io/badge/⬅_Voltar_para_Laboratórios_Mulher_Digital-2D1B2E?style=for-the-badge&logo=github&logoColor=E8B4A0" />
   </a>
 </div>
 
@@ -204,6 +193,6 @@ Compreender os mecanismos fundamentais de controle de acesso, criação de conta
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=120&section=footer&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=120&section=footer&animation=fadeIn" width="100%" />
 
 </div>
