@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=220&section=header&text=DHCP%20e%20Troubleshooting&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=Laborat%C3%B3rio%20de%20Redes%20%7C%20Cisco%20Packet%20Tracer&descAlignY=55&descSize=20&descColor=58A6FF&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=DHCP%20e%20Troubleshooting&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=Laborat%C3%B3rio%20de%20Redes%20%7C%20Cisco%20Packet%20Tracer&descAlignY=55&descSize=20&descColor=E8B4A0&animation=fadeIn" width="100%" />
 
-<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Networking_CCST-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Troubleshooting-161B22?style=for-the-badge&logo=quicklook&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Networking_CCST-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Troubleshooting-2D1B2E?style=for-the-badge&logo=quicklook&logoColor=E8B4A0" />
 
 </div>
 
@@ -13,7 +13,7 @@
 ## 🎯 O Objetivo
 Neste laboratório, o foco foi configurar o roteador para entregar endereços IP automaticamente para os computadores da rede (servidor DHCP). Isso evita o trabalho manual e previne erros de digitação, algo essencial para manter a integridade e a organização em redes corporativas.
 
-> **🛡️ Visão de Segurança (SOC):** 
+> **🛡️ Visão de Segurança (SOC):**  
 > Entender como o DHCP distribui os IPs é fundamental para a triagem de incidentes. Em um cenário real de SOC, se um alerta de segurança apontar para o IP `192.168.1.11`, eu preciso saber analisar a tabela DHCP para descobrir exatamente **qual máquina** recebeu esse endereço naquele momento.
 
 ---
@@ -28,9 +28,9 @@ Neste laboratório, o foco foi configurar o roteador para entregar endereços IP
 ## 💡 O Que Aprendi na Prática (Conceitos Técnicos)
 Este laboratório foi fundamental para consolidar a base de endereçamento e comunicação:
 
-*   **Gateway:** Aprendi que ele atua como a "porta de saída" da nossa rede local. No laboratório, configurei a interface do roteador (IP `192.168.1.1`) para ser esse Gateway, permitindo que os computadores saibam por onde enviar informações para fora da rede.
-*   **DHCP Pool:** Entendi que o "Pool" é um grupo (ou bolsão) de endereços IP. Precise criar esse Pool no roteador para que ele tivesse uma lista de IPs válidos para distribuir, garantindo que as máquinas pudessem se comunicar.
-*   **Troubleshooting:** A prática da investigação. Apliquei o troubleshooting real quando me deparei com um erro no roteador, precisando analisar logs para descobrir a causa e aplicar a correção (detalhes na seção de conflitos abaixo).
+- **Gateway:** Aprendi que ele atua como a "porta de saída" da nossa rede local. No laboratório, configurei a interface do roteador (IP `192.168.1.1`) para ser esse Gateway, permitindo que os computadores saibam por onde enviar informações para fora da rede.
+- **DHCP Pool:** Entendi que o "Pool" é um grupo (ou bolsão) de endereços IP. Precisei criar esse Pool no roteador para que ele tivesse uma lista de IPs válidos para distribuir, garantindo que as máquinas pudessem se comunicar.
+- **Troubleshooting:** A prática da investigação. Apliquei o troubleshooting real quando me deparei com um erro no roteador, precisando analisar logs para descobrir a causa e aplicar a correção (detalhes na seção de conflitos abaixo).
 
 ---
 
@@ -78,11 +78,15 @@ Durante a configuração, enfrentei um problema de rede que exigiu investigaçã
 <br>
 
 <div align="center">
-  <a href="https://github.com/fer-isa/Minhas-Notas">
-    <img src="https://img.shields.io/badge/⬅_Voltar_para_Minhas_Notas-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" />
+  <a href="https://github.com/fer-isa/Minhas-Notas/tree/main/Laboratorios/Mulher-Digital">
+    <img src="https://img.shields.io/badge/⬅_Voltar_para_Laboratórios_Mulher_Digital-2D1B2E?style=for-the-badge&logo=github&logoColor=E8B4A0" />
   </a>
 </div>
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A4365,50:1A365D,100:0B1D3A&height=100&section=footer" width="100%" />
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=120&section=footer&animation=fadeIn" width="100%" />
+
+</div>
