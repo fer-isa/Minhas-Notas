@@ -1,26 +1,26 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=220&section=header&text=Habilidades%20para%20o%20Trabalho&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Soft%20Skills%20e%20Empregabilidade%20%7C%20Forma%C3%A7%C3%A3o%20Mulher%20Digital&descAlignY=55&descSize=18&descColor=58A6FF&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=Habilidades%20para%20o%20Trabalho&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Soft%20Skills%20e%20Empregabilidade%20%7C%20Forma%C3%A7%C3%A3o%20Mulher%20Digital&descAlignY=55&descSize=18&descColor=E8B4A0&animation=fadeIn" width="100%" />
 
-<img src="https://img.shields.io/badge/Carreira-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Soft_Skills-161B22?style=for-the-badge&logo=target&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Trilha_Mulher_Digital-161B22?style=for-the-badge&logo=gitbook&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/Carreira-2D1B2E?style=for-the-badge&logo=linkedin&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Soft_Skills-2D1B2E?style=for-the-badge&logo=target&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Trilha_Mulher_Digital-2D1B2E?style=for-the-badge&logo=gitbook&logoColor=E8B4A0" />
 
 </div>
 
 <br>
 
 ## 📌 Visão Geral
-Documentação estruturada de competências sociocomportamentais, planejamento de carreira e empregabilidade para tecnologia. Este diretório integra o conteúdo das aulas da Formação Mulher Digital com a apostila da professora Samia Melifian, traduzindo conceitos de desenvolvimento profissional para a rotina prática de um Centro de Operações de Segurança (SOC) e Suporte de TI.
+Documentação estruturada de competências sociocomportamentais, planejamento de carreira e empregabilidade para tecnologia. Este diretório integra o conteúdo das aulas da Formação Mulher Digital com a apostila da professora Samia Melifian, traduzindo conceitos de desenvolvimento profissional para a rotina prática de um Centro de Operações de Rede (NOC) e Cibersegurança.
 
 ---
 
 ## 🧠 Como eu documento Soft Skills?
 
 O foco aqui não é registrar definições teóricas abstratas, mas aplicar manuais de conduta profissional:
-* **Comunicação Assertiva:** Como traduzir incidentes críticos com clareza para equipes multidisciplinares e liderança.
-* **Pensamento Crítico:** Triagem lógica de eventos para priorizar riscos reais e evitar conclusões precipitadas em investigações.
-* **Método e Organização:** Gestão de SLAs, rotinas de documentação técnica e passagem de turno (*handoff*) estruturada.
+- **Comunicação Assertiva:** Como traduzir incidentes críticos com clareza para equipes multidisciplinares e liderança.
+- **Pensamento Crítico:** Triagem lógica de eventos para priorizar riscos reais e evitar conclusões precipitadas em investigações.
+- **Método e Organização:** Gestão de SLAs, rotinas de documentação técnica e passagem de turno (*handoff*) estruturada.
 
 ---
 
@@ -76,10 +76,10 @@ Técnicas do Sebrae, Roteiro "Pé na Porta", Princípio IDA e o Exercício Prát
 
 <div align="center">
   <a href="https://github.com/fer-isa/Minhas-Notas">
-    <img src="https://img.shields.io/badge/⬅_Voltar_para_Minhas_Notas-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" />
+    <img src="https://img.shields.io/badge/⬅_Voltar_para_Minhas_Notas-2D1B2E?style=for-the-badge&logo=github&logoColor=E8B4A0" />
   </a>
 </div>
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A4365,50:1A365D,100:0B1D3A&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=100&section=footer" width="100%" />
