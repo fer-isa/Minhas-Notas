@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=220&section=header&text=Provisionamento%20da%20VM%20Cisco&fontSize=44&fontColor=FFFFFF&fontAlignY=35&desc=Troubleshooting%20de%20Download%2C%20Importa%C3%A7%C3%A3o%20e%20Valida%C3%A7%C3%A3o%20%7C%20VirtualBox&descAlignY=55&descSize=18&descColor=58A6FF&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=Provisionamento%20da%20VM%20Cisco&fontSize=44&fontColor=FFFFFF&fontAlignY=35&desc=Troubleshooting%20de%20Download%2C%20Importa%C3%A7%C3%A3o%20e%20Valida%C3%A7%C3%A3o%20%7C%20SOC&descAlignY=55&descSize=18&descColor=E8B4A0&animation=fadeIn" width="100%" />
 
-<img src="https://img.shields.io/badge/Oracle_VirtualBox-161B22?style=for-the-badge&logo=virtualbox&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Cisco_NetAcad-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Troubleshooting_curl-161B22?style=for-the-badge&logo=gnubash&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Diagnóstico_de_Erros-161B22?style=for-the-badge&logo=shield&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/Oracle_VirtualBox-2D1B2E?style=for-the-badge&logo=virtualbox&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Cisco_NetAcad-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Troubleshooting_curl-2D1B2E?style=for-the-badge&logo=gnubash&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Ciberseguran%C3%A7a_%2F_SOC-2D1B2E?style=for-the-badge&logo=shield&logoColor=E8B4A0" />
 
 </div>
 
@@ -15,7 +15,7 @@
 Baixar a máquina virtual oficial do curso da Cisco (`Cybersecurity_Lab_VM.ova`) e importá-la no **Oracle VM VirtualBox** para usar nos laboratórios de Redes e Cibersegurança (NetAcad / Cisco / Mulher Digital). O caminho não foi direto: o primeiro download falhou e o **troubleshooting do erro de importação** virou a parte central deste laboratório.
 
 > **🛡️ Visão de Segurança (SOC):**  
-> Executar um arquivo que chegou incompleto ou corrompido é um risco operacional. Diagnosticar o erro a partir da mensagem do sistema, entender a causa e adotar uma forma de download mais estável é o tipo de raciocínio de investigação esperado em Suporte Técnico e SOC Nível 1.
+> Executar um arquivo que chegou incompleto ou corrompido é um risco operacional. Diagnosticar o erro a partir da mensagem do sistema, entender a causa e adotar uma forma de download mais estável é o tipo de raciocínio de investigação esperado em **Cibersegurança / SOC Nível 1**.
 
 ---
 
@@ -47,7 +47,7 @@ Baixar a máquina virtual oficial do curso da Cisco (`Cybersecurity_Lab_VM.ova`)
 ## 🛠️ A Solução: Download pela Linha de Comando
 
 <details open>
-  <summary><b>⬇️️ 3. Download com curl (Clique para recolher)</b></summary>
+  <summary><b>⬇ 3. Download com curl (Clique para recolher)</b></summary>
   <br>
   <ul>
     <li><b>Estratégia:</b> excluir o arquivo danificado e baixar pelo terminal com o <code>curl</code>, que é mais estável, em vez de insistir no navegador.</li>
@@ -64,9 +64,9 @@ Baixar a máquina virtual oficial do curso da Cisco (`Cybersecurity_Lab_VM.ova`)
 ---
 
 ## 💡 O Que Aprendi na Prática (Conceitos Técnicos)
-* **OVA = tar:** o `.ova` empacota o descritor `.ovf` e os discos virtuais em um único arquivo tar. Um erro de checksum de tar indica arquivo truncado ou corrompido.
-* **URLs pré-assinadas (AWS S3):** o acesso ao arquivo depende de um token temporário. Se ele expira durante a transferência, o download é cortado sem aviso claro.
-* **`curl -L` e `curl -o`:** seguir redirecionamentos e controlar o nome do arquivo de saída são essenciais para baixar corretamente links assinados.
+- **OVA = tar:** o `.ova` empacota o descritor `.ovf` e os discos virtuais em um único arquivo tar. Um erro de checksum de tar indica arquivo truncado ou corrompido.
+- **URLs pré-assinadas (AWS S3):** o acesso ao arquivo depende de um token temporário. Se ele expira durante a transferência, o download é cortado sem aviso claro.
+- **`curl -L` e `curl -o`:** seguir redirecionamentos e controlar o nome do arquivo de saída são essenciais para baixar corretamente links assinados.
 
 ---
 
@@ -136,15 +136,11 @@ Após o download íntegro, a máquina virtual **importou sem o erro de checksum*
 ---
 
 <div align="center">
-  <a href="https://github.com/fer-isa/Minhas-Notas/tree/main/Mulher-Digital/Ciberseguranca">
-    <img src="https://img.shields.io/badge/⬅_Voltar_para_Índice_de_Cibersegurança-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" />
+  <a href="https://github.com/fer-isa/Minhas-Notas/tree/main/Laboratorios/Mulher-Digital/01-Cybersecurity-LabVM-Workstation">
+    <img src="https://img.shields.io/badge/⬅_Voltar_para_LabVM_Workstation-2D1B2E?style=for-the-badge&logo=github&logoColor=E8B4A0" />
   </a>
 </div>
 
 <br>
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=120&section=footer&animation=fadeIn" width="100%" />
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=100&section=footer" width="100%" />
