@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=220&section=header&text=Redes%20Hier%C3%A1rquicas&fontSize=60&fontColor=FFFFFF&fontAlignY=35&desc=Modelo%20de%203%20Camadas%20%7C%20Laborat%C3%B3rio%20Cisco&descAlignY=55&descSize=20&descColor=58A6FF&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=Redes%20Hier%C3%A1rquicas&fontSize=60&fontColor=FFFFFF&fontAlignY=35&desc=Modelo%20de%203%20Camadas%20%7C%20Laborat%C3%B3rio%20Cisco&descAlignY=55&descSize=20&descColor=E8B4A0&animation=fadeIn" width="100%" />
 
-<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Networking_CCST-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Topologia_Hierárquica-161B22?style=for-the-badge&logo=sitemap&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Networking_CCST-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Topologia_Hierárquica-2D1B2E?style=for-the-badge&logo=sitemap&logoColor=E8B4A0" />
 
 </div>
 
@@ -13,14 +13,15 @@
 ## 🎯 O Objetivo do Laboratório
 O objetivo deste projeto foi sair das redes pequenas e estruturar a base de uma rede corporativa de grande porte, utilizando o modelo clássico de **Três Camadas da Cisco**. A prática envolveu segmentar o ambiente fisicamente, respeitar as velocidades das portas e configurar o endereçamento IP estático para o roteamento correto.
 
-> **🛡️ Visão de Segurança (SOC):** 
+> **🛡️ Visão de Segurança (SOC):**  
 > Conhecer o modelo de 3 camadas (Acesso, Distribuição e Núcleo) é a base para criar políticas de segurança eficientes (ACLs). Se um atacante compromete um PC na camada de **Acesso**, o analista de SOC precisa saber como esse tráfego sobe para a **Distribuição** para tentar bloquear a ameaça antes que ela se espalhe lateralmente para outros departamentos ou atinja o **Núcleo** (Core) da empresa.
 
 ---
 
 ## 🏗️ A Topologia e os Equipamentos
+
 <div align="center">
-  <img width="792" height="647" alt="image" src="https://github.com/user-attachments/assets/00918893-4a6b-452d-8a0f-d82ab08b951b" />
+  <img src="https://github.com/user-attachments/assets/00918893-4a6b-452d-8a0f-d82ab08b951b" width="792" alt="Topologia Hierárquica de 3 Camadas" />
   <p><i>A divisão clássica: Roteador no topo (Núcleo), Switch parrudo no meio (Distribuição) e Switches menores na base (Acesso).</i></p>
 </div>
 
@@ -62,9 +63,8 @@ Router(config)# interface GigabitEthernet0/0/0
 Router(config-if)# ip address 192.168.1.1 255.255.255.0
 Router(config-if)# no shutdown
 Router(config-if)# exit
-
-````
-
+```
+---
 
 ## 💡 Meus Desafios e Aprendizados Reais
 
@@ -94,11 +94,15 @@ https://github.com/user-attachments/assets/954627db-564b-43d2-9a32-46759071eee7
 <br>
 
 <div align="center">
-  <a href="https://github.com/fer-isa/Minhas-Notas">
-    <img src="https://img.shields.io/badge/⬅_Voltar_para_Minhas_Notas-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" />
+  <a href="https://github.com/fer-isa/Minhas-Notas/tree/main/Laboratorios/Mulher-Digital">
+    <img src="https://img.shields.io/badge/⬅_Voltar_para_Laboratórios_Mulher_Digital-2D1B2E?style=for-the-badge&logo=github&logoColor=E8B4A0" />
   </a>
 </div>
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A4365,50:1A365D,100:0B1D3A&height=100&section=footer" width="100%" />
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=120&section=footer&animation=fadeIn" width="100%" />
+
+</div>
