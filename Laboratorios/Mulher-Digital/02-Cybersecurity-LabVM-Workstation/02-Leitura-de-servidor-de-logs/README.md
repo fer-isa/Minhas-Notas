@@ -1,13 +1,13 @@
 
 <div align="center">
 
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=Leitura%20de%20Servidor%20de%20Logs&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Inspe%C3%A7%C3%A3o%20via%20CLI%2C%20Monitoramento%20em%20Tempo%20Real%20e%20Journalctl%20%7C%20Linux%20e%20Redes&descAlignY=55&descSize=16&descColor=E8B4A0&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=Leitura%20de%20Servidor%20de%20Logs&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Inspe%C3%A7%C3%A3o%20via%20CLI%2C%20Monitoramento%20em%20Tempo%20Real%20e%20Journalctl%20%7C%20Linux%20e%20Redes&descAlignY=55&descSize=16&descColor=E8B4A0&animation=fadeIn)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=Leitura%20de%20Servidor%20de%20Logs&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Inspe%C3%A7%C3%A3o%20via%20CLI%2C%20Monitoramento%20em%20Tempo%20Real%20e%20Journalctl%20%7C%20Linux%20e%20Redes&descAlignY=55&descSize=16&descColor=E8B4A0&animation=fadeIn" width="100%" />
 
-<img src="[https://img.shields.io/badge/Linux_Terminal-2D1B2E?style=for-the-badge&logo=gnubash&logoColor=E8B4A0](https://img.shields.io/badge/Linux_Terminal-2D1B2E?style=for-the-badge&logo=gnubash&logoColor=E8B4A0)" />
-<img src="[https://img.shields.io/badge/Cisco_NetAcad-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0](https://img.shields.io/badge/Cisco_NetAcad-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0)" />
-<img src="[https://img.shields.io/badge/Log_Analysis-2D1B2E?style=for-the-badge&logo=elasticstack&logoColor=E8B4A0](https://img.shields.io/badge/Log_Analysis-2D1B2E?style=for-the-badge&logo=elasticstack&logoColor=E8B4A0)" />
-<img src="[https://img.shields.io/badge/Systemd_Journalctl-2D1B2E?style=for-the-badge&logo=linux&logoColor=E8B4A0](https://img.shields.io/badge/Systemd_Journalctl-2D1B2E?style=for-the-badge&logo=linux&logoColor=E8B4A0)" />
-<img src="[https://img.shields.io/badge/Troubleshooting_Linux-2D1B2E?style=for-the-badge&logo=shield&logoColor=E8B4A0](https://img.shields.io/badge/Troubleshooting_Linux-2D1B2E?style=for-the-badge&logo=shield&logoColor=E8B4A0)" />
+<img src="https://img.shields.io/badge/Linux_Terminal-2D1B2E?style=for-the-badge&logo=gnubash&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Cisco_NetAcad-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Log_Analysis-2D1B2E?style=for-the-badge&logo=elasticstack&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Systemd_Journalctl-2D1B2E?style=for-the-badge&logo=linux&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Troubleshooting_Linux-2D1B2E?style=for-the-badge&logo=shield&logoColor=E8B4A0" />
 
 </div>
 
@@ -41,3 +41,14 @@ Dominar as ferramentas fundamentais de linha de comando Linux (`cat`, `more`, `l
 ```bash
 su analyst
 Password: cyberops
+````
+
+<div align="center">
+  <a href="https://github.com/fer-isa/Minhas-Notas/tree/main/Laboratorios/Mulher-Digital/01-Cybersecurity-LabVM-Workstation">
+    <img src="https://img.shields.io/badge/⬅_Voltar_para_LabVM_Workstation-2D1B2E?style=for-the-badge&logo=github&logoColor=E8B4A0" />
+  </a>
+</div>
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=100&section=footer" width="100%" />
