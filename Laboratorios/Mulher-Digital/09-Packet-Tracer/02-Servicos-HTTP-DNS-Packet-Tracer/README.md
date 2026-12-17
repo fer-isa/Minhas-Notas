@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=220&section=header&text=HTTP%20e%20DNS&fontSize=64&fontColor=FFFFFF&fontAlignY=35&desc=Como%20a%20Internet%20Funciona%20%7C%20Laborat%C3%B3rio%20Cisco&descAlignY=55&descSize=20&descColor=58A6FF&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=HTTP%20e%20DNS&fontSize=64&fontColor=FFFFFF&fontAlignY=35&desc=Como%20a%20Internet%20Funciona%20%7C%20Laborat%C3%B3rio%20Cisco&descAlignY=55&descSize=20&descColor=E8B4A0&animation=fadeIn" width="100%" />
 
-<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Networking_CCST-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Troubleshooting-161B22?style=for-the-badge&logo=quicklook&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Networking_CCST-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Troubleshooting-2D1B2E?style=for-the-badge&logo=quicklook&logoColor=E8B4A0" />
 
 </div>
 
@@ -13,7 +13,7 @@
 ## 🎯 O Objetivo do Laboratório
 Neste exercício, o foco foi entender o que acontece "por baixo dos panos" quando digitamos o endereço de um site no navegador. O objetivo prático foi configurar um Servidor Central para hospedar uma página Web (serviço HTTP) e atuar como um tradutor de nomes (serviço DNS), permitindo que o computador cliente acesse o site pelo nome em vez de decorar números de IP.
 
-> **🛡️ Visão de Segurança (SOC):** 
+> **🛡️ Visão de Segurança (SOC):**  
 > Compreender o fluxo de DNS e HTTP é vital para a defesa cibernética. Em um SOC, analisar consultas DNS suspeitas é uma das principais formas de descobrir se uma máquina da rede foi infectada e está se comunicando com um invasor (C2). Da mesma forma, o tráfego HTTP é o vetor principal para investigar ataques a aplicações web.
 
 ---
@@ -30,9 +30,9 @@ Neste exercício, o foco foi entender o que acontece "por baixo dos panos" quand
 
 Documentar quando as coisas dão errado é a melhor forma de aprender. Durante a montagem deste laboratório, enfrentei obstáculos práticos que me ajudaram a entender como a investigação (troubleshooting) funciona na vida real:
 
-*   **A "Pegadinha" do Serviço DNS:** Em determinado momento, os testes de resolução de nomes falharam. Eu tinha certeza de que havia configurado os IPs corretos na tabela. O problema? Havia esquecido de marcar a opção "On" para ativar o serviço no servidor. O aprendizado: não basta preencher as tabelas, é preciso garantir que o serviço esteja ativado. Atenção aos detalhes básicos é essencial.
-*   **Atenção à Sintaxe no Terminal:** Tive dificuldade com a sintaxe exata dos comandos. Ao tentar investigar o domínio, digitei <code>nslookup [www.aula.com]</code>. O terminal retornou um erro de domínio inexistente porque interpretou os colchetes como parte do nome do site. Aprendi na prática que o prompt (CLI) exige comandos limpos e diretos.
-*   **Adaptação à "Tela Preta":** A própria navegação e uso do terminal (Command Prompt) tem sido um ótimo exercício de paciência e foco investigativo, me ensinando a interpretar mensagens de erro no meio de várias linhas de execução.
+- **A "Pegadinha" do Serviço DNS:** Em determinado momento, os testes de resolução de nomes falharam. Eu tinha certeza de que havia configurado os IPs corretos na tabela. O problema? Havia esquecido de marcar a opção "On" para ativar o serviço no servidor. O aprendizado: não basta preencher as tabelas, é preciso garantir que o serviço esteja ativado. Atenção aos detalhes básicos é essencial.
+- **Atenção à Sintaxe no Terminal:** Tive dificuldade com a sintaxe exata dos comandos. Ao tentar investigar o domínio, digitei <code>nslookup [www.aula.com]</code>. O terminal retornou um erro de domínio inexistente porque interpretou os colchetes como parte do nome do site. Aprendi na prática que o prompt (CLI) exige comandos limpos e diretos.
+- **Adaptação à "Tela Preta":** A própria navegação e uso do terminal (Command Prompt) tem sido um ótimo exercício de paciência e foco investigativo, me ensinando a interpretar mensagens de erro no meio de várias linhas de execução.
 
 ---
 
@@ -92,11 +92,15 @@ Para provar que a teoria funcionou na prática, executei os seguintes testes a p
 <br>
 
 <div align="center">
-  <a href="https://github.com/fer-isa/Minhas-Notas">
-    <img src="https://img.shields.io/badge/⬅_Voltar_para_Minhas_Notas-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" />
+  <a href="https://github.com/fer-isa/Minhas-Notas/tree/main/Laboratorios/Mulher-Digital">
+    <img src="https://img.shields.io/badge/⬅_Voltar_para_Laboratórios_Mulher_Digital-2D1B2E?style=for-the-badge&logo=github&logoColor=E8B4A0" />
   </a>
 </div>
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A4365,50:1A365D,100:0B1D3A&height=100&section=footer" width="100%" />
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=120&section=footer&animation=fadeIn" width="100%" />
+
+</div>
