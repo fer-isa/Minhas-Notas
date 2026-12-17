@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=220&section=header&text=Redes:%20Conceitos%20B%C3%A1sicos&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=M%C3%B3dulos%2010%20ao%2015%20%7C%20Forma%C3%A7%C3%A3o%20Mulher%20Digital&descAlignY=55&descSize=20&descColor=58A6FF&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=Redes:%20Conceitos%20B%C3%A1sicos&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=M%C3%B3dulos%2010%20ao%2015%20%7C%20Forma%C3%A7%C3%A3o%20Mulher%20Digital&descAlignY=55&descSize=20&descColor=E8B4A0&animation=fadeIn" width="100%" />
 
-<img src="https://img.shields.io/badge/Cisco_Academy-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Roteamento_e_Protocolos-161B22?style=for-the-badge&logo=sitemap&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Trilha_Mulher_Digital-161B22?style=for-the-badge&logo=gitbook&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/Cisco_Academy-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Roteamento_e_Protocolos-2D1B2E?style=for-the-badge&logo=sitemap&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Trilha_Mulher_Digital-2D1B2E?style=for-the-badge&logo=gitbook&logoColor=E8B4A0" />
 
 </div>
 
 <br>
 
-## 📌 Visão Geral
+## 💡 Minha Visão (Resumo NOC)
 O fechamento da nossa base de redes! Aqui desmistificamos como os IPs e as máscaras funcionam, os 3 protocolos mágicos que fazem a rede ter vida (DHCP, DNS e ARP), como os roteadores escolhem caminhos e os comandos essenciais para testar se tudo está funcionando na prática.
 
 ---
@@ -21,13 +21,13 @@ O fechamento da nossa base de redes! Aqui desmistificamos como os IPs e as másc
 Todo IP é dividido em duas partes. A **Máscara de Sub-rede** é o "muro" que separa essas duas coisas: ela diz aos equipamentos até onde vai o nome da rua (A Rede) e onde começa o número da casa (O Host).
 
 ### 2. IPs Públicos vs. Privados
-* 🌍 **IP Público:** É o endereço oficial da sua casa na internet. Só existe um no mundo inteiro e é roteável em qualquer lugar.
-* 🏠 **IP Privado:** É o apelido que você dá para os cômodos de casa (Quarto 1, Quarto 2). A internet lá fora não faz ideia de quem são eles; só o seu roteador local os conhece.
+- 🌍 **IP Público:** É o endereço oficial da sua casa na internet. Só existe um no mundo inteiro e é roteável em qualquer lugar.
+- 🏠 **IP Privado:** É o apelido que você dá para os cômodos de casa (Quarto 1, Quarto 2). A internet lá fora não faz ideia de quem são eles; só o seu roteador local os conhece.
 
 ### 3. O Jeito de Falar (Modos de Transmissão)
-* 📞 **Unicast:** Uma ligação telefônica privada. Um fala direto com o outro (1 para 1).
-* 📢 **Broadcast:** Pegar um megafone e gritar no meio da sala. Todos os computadores da rede local escutam (1 para Todos).
-* 💬 **Multicast:** Mandar mensagem num grupo do WhatsApp. Só recebe quem faz parte daquele grupo específico (1 para Alguns).
+- 📞 **Unicast:** Uma ligação telefônica privada. Um fala direto com o outro (1 para 1).
+- 📢 **Broadcast:** Pegar um megafone e gritar no meio da sala. Todos os computadores da rede local escutam (1 para Todos).
+- 💬 **Multicast:** Mandar mensagem num grupo do WhatsApp. Só recebe quem faz parte daquele grupo específico (1 para Alguns).
 
 ---
 
@@ -44,8 +44,8 @@ Todo IP é dividido em duas partes. A **Máscara de Sub-rede** é o "muro" que s
 <br>
 
 ### Como o Roteador escolhe o caminho (Rotas)
-* **Rota Estática:** O administrador digita o caminho na mão. É seguro, mas dá muito trabalho se a rede for grande.
-* **Rota Dinâmica (OSPF / RIP):** É o "Waze" dos roteadores. Eles conversam entre si e recalculam a rota sozinhos se um cabo quebrar no meio do caminho.
+- **Rota Estática:** O administrador digita o caminho na mão. É seguro, mas dá muito trabalho se a rede for grande.
+- **Rota Dinâmica (OSPF / RIP):** É o "Waze" dos roteadores. Eles conversam entre si e recalculam a rota sozinhos se um cabo quebrar no meio do caminho.
 
 <br>
 
