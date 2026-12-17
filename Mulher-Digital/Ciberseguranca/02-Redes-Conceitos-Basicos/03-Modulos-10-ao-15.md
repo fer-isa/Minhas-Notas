@@ -63,8 +63,7 @@ ping 8.8.8.8
 
 # Mostra o caminho exato e todos os roteadores por onde o pacote passou até o destino
 tracert 8.8.8.8
-
-````
+```
 
 <br>
 
@@ -77,3 +76,5 @@ tracert 8.8.8.8
 <br>
 
 <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=100&section=footer)" width="100%" />
+
+
