@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=220&section=header&text=Monitoramento%20de%20Recursos%20no%20Windows&fontSize=38&fontColor=FFFFFF&fontAlignY=35&desc=Servi%C3%A7os%20do%20Sistema%2C%20Performance%20Monitor%20e%20Event%20Viewer%20%7C%20Windows%20Admin%20SOC&descAlignY=55&descSize=15&descColor=58A6FF&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=Monitoramento%20de%20Recursos%20no%20Windows&fontSize=38&fontColor=FFFFFF&fontAlignY=35&desc=Servi%C3%A7os%20do%20Sistema%2C%20Performance%20Monitor%20e%20Event%20Viewer%20%7C%20NOC%20e%20SOC&descAlignY=55&descSize=15&descColor=E8B4A0&animation=fadeIn" width="100%" />
 
-<img src="https://img.shields.io/badge/Windows_11-161B22?style=for-the-badge&logo=windows11&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Cisco_NetAcad-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Performance_Monitor-161B22?style=for-the-badge&logo=databricks&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Event_Viewer-161B22?style=for-the-badge&logo=target&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/SOC_Fundamentals-161B22?style=for-the-badge&logo=shield&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/Windows_11-2D1B2E?style=for-the-badge&logo=windows11&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Cisco_NetAcad-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Performance_Monitor-2D1B2E?style=for-the-badge&logo=databricks&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Event_Viewer-2D1B2E?style=for-the-badge&logo=target&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/NOC_e_SOC-2D1B2E?style=for-the-badge&logo=shield&logoColor=E8B4A0" />
 
 </div>
 
@@ -84,9 +84,9 @@ Compreender a administração, monitoramento e diagnóstico de recursos no siste
 ---
 
 ## 💡 O Que Aprendi na Prática (Conceitos Técnicos)
-* **Auditoria de Serviços como Vetor de Ameaça:** Serviços locais desnecessários ou configurados como automáticos ampliam a superfície de ataque. O monitoramento contínuo via Event Log permite correlacionar comandos maliciosos executados para levantar portas e túneis remotos.
-* **Mapeamento de Linha de Base (Baseline) de Hardware:** Utilizar o Monitor de Desempenho e coletores de dados automatizados em CSV permite estabelecer métricas de normalidade (CPU, memória e disco), viabilizando a identificação de comportamentos anômalos (como criptomineração ou exfiltração massiva).
-* **Estruturação de Logs do Windows:** Compreender a taxonomia dos logs (`Sistema`, `Aplicativo`, `Segurança`) e a correlação entre provedores e IDs de eventos acelera investigações de triagem em incidentes corporativos.
+- **Auditoria de Serviços como Vetor de Ameaça:** Serviços locais desnecessários ou configurados como automáticos ampliam a superfície de ataque. O monitoramento contínuo via Event Log permite correlacionar comandos maliciosos executados para levantar portas e túneis remotos.
+- **Mapeamento de Linha de Base (Baseline) de Hardware:** Utilizar o Monitor de Desempenho e coletores de dados automatizados em CSV permite estabelecer métricas de normalidade (CPU, memória e disco), viabilizando a identificação de comportamentos anômalos (como criptomineração ou exfiltração massiva).
+- **Estruturação de Logs do Windows:** Compreender a taxonomia dos logs (`Sistema`, `Aplicativo`, `Segurança`) e a correlação entre provedores e IDs de eventos acelera investigações de triagem em incidentes corporativos.
 
 ---
 
@@ -96,7 +96,7 @@ Compreender a administração, monitoramento e diagnóstico de recursos no siste
   <summary><b>1. Estado Inicial dos Adaptadores de Rede (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <img width="750" alt="Evidência 1 - Conexões de Rede Antes do Serviço"  src="https://github.com/user-attachments/assets/2de36c25-2b61-43d7-9322-dbba04183478" />
+    <img width="750" alt="Evidência 1 - Conexões de Rede Antes do Serviço" src="https://github.com/user-attachments/assets/2de36c25-2b61-43d7-9322-dbba04183478" />
     <p><i>Janela Conexões de Rede antes da inicialização do serviço RemoteAccess, exibindo apenas adaptadores convencionais.</i></p>
   </div>
 </details>
@@ -105,7 +105,7 @@ Compreender a administração, monitoramento e diagnóstico de recursos no siste
   <summary><b>2. Instanciação Dinâmica de Interface de Entrada (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <img width="750" alt="Evidência 2 - Conexões de Entrada Criadas"  src="https://github.com/user-attachments/assets/91e66b40-283a-428e-bf7e-31d5abe00749" />
+    <img width="750" alt="Evidência 2 - Conexões de Entrada Criadas" src="https://github.com/user-attachments/assets/91e66b40-283a-428e-bf7e-31d5abe00749" />
     <p><i>Surgimento da interface <b>Conexões de Entrada</b> imediatamente após a inicialização do serviço de Roteamento e Acesso Remoto.</i></p>
   </div>
 </details>
@@ -114,7 +114,7 @@ Compreender a administração, monitoramento e diagnóstico de recursos no siste
   <summary><b>3. Interrupção Controlada do Serviço (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <img width="750" alt="Evidência 3 - Parando Serviço RemoteAccess"  src="https://github.com/user-attachments/assets/7f714367-d5d8-444e-9e05-07c21b057c26" />
+    <img width="750" alt="Evidência 3 - Parando Serviço RemoteAccess" src="https://github.com/user-attachments/assets/7f714367-d5d8-444e-9e05-07c21b057c26" />
     <p><i>Execução da parada do serviço no console de gerenciamento do Windows.</i></p>
   </div>
 </details>
@@ -123,7 +123,7 @@ Compreender a administração, monitoramento e diagnóstico de recursos no siste
   <summary><b>4. Validação de Propriedades e Estado Parado/Desativado (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <img width="500" alt="Evidência 4 - Propriedades do Serviço Desativado"  src="https://github.com/user-attachments/assets/a7fccf20-30ae-488e-a67e-aee4b00f8356" />
+    <img width="500" alt="Evidência 4 - Propriedades do Serviço Desativado" src="https://github.com/user-attachments/assets/a7fccf20-30ae-488e-a67e-aee4b00f8356" />
     <p><i>Configuração do serviço <b>RemoteAccess</b> revertida para Tipo de Inicialização: <b>Desativado</b> e Status: <b>Parado</b>.</i></p>
   </div>
 </details>
@@ -141,7 +141,7 @@ Compreender a administração, monitoramento e diagnóstico de recursos no siste
   <summary><b>6. Auditoria de Eventos do Sistema no Event Viewer (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <img width="750" alt="Evidência 6 - Lista de Eventos no Log de Sistema"   src="https://github.com/user-attachments/assets/a21668c8-771d-4510-a69a-5c690e41f90a" />
+    <img width="750" alt="Evidência 6 - Lista de Eventos no Log de Sistema" src="https://github.com/user-attachments/assets/a21668c8-771d-4510-a69a-5c690e41f90a" />
     <p><i>Listagem dos eventos gerados pelo <b>Service Control Manager</b> no log de Sistema.</i></p>
   </div>
 </details>
@@ -150,7 +150,7 @@ Compreender a administração, monitoramento e diagnóstico de recursos no siste
   <summary><b>7. Detalhamento Forense da Transição de Inicialização (ID 7040) (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <img width="600" alt="Evidência 7 - Detalhe Event ID 7040"/>
+    <img width="600" alt="Evidência 7 - Detalhe Event ID 7040" src="https://github.com/user-attachments/assets/fe14540c-2bc5-4531-8fab-c04187945536" />
     <p><i>Propriedades do <b>Evento 7040</b> comprovando o registro de alteração no tipo de inicialização do serviço RemoteAccess.</i></p>
   </div>
 </details>
@@ -158,7 +158,7 @@ Compreender a administração, monitoramento e diagnóstico de recursos no siste
 ---
 
 ## 📚 Referência Técnica: Roteiro Oficial do Laboratório (Cisco NetAcad)
-> ℹ️ Esta secção resume o guião oficial "Laboratório - Monitorar e gerenciar recursos do sistema no Windows" e serve como **referência técnica**, não como relato do que foi executado.
+> ℹ️ Esta seção resume o roteiro oficial "Laboratório - Monitorar e gerenciar recursos do sistema no Windows" e serve como **referência técnica**, não como relato do que foi executado.
 
 <details>
   <summary><b>📋 Resumo do Roteiro Oficial (Clique para expandir)</b></summary>
@@ -195,8 +195,8 @@ Compreender a administração, monitoramento e diagnóstico de recursos no siste
 ---
 
 <div align="center">
-  <a href="https://github.com/fer-isa/Minhas-Notas/tree/main/Mulher-Digital/Ciberseguranca">
-    <img src="https://img.shields.io/badge/⬅_Voltar_para_Índice_de_Cibersegurança-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" />
+  <a href="https://github.com/fer-isa/Minhas-Notas/tree/main/Laboratorios/Mulher-Digital/01-Cybersecurity-LabVM-Workstation">
+    <img src="https://img.shields.io/badge/⬅_Voltar_para_LabVM_Workstation-2D1B2E?style=for-the-badge&logo=github&logoColor=E8B4A0" />
   </a>
 </div>
 
@@ -204,6 +204,6 @@ Compreender a administração, monitoramento e diagnóstico de recursos no siste
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=120&section=footer&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=120&section=footer&animation=fadeIn" width="100%" />
 
 </div>
