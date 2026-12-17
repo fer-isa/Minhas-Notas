@@ -63,3 +63,17 @@ ping 8.8.8.8
 
 # Mostra o caminho exato e todos os roteadores por onde o pacote passou até o destino
 tracert 8.8.8.8
+
+````
+
+<br>
+
+<div align="center">
+  <a href="[https://github.com/fer-isa/Minhas-Notas/tree/main/Mulher-Digital/Ciberseguranca](https://github.com/fer-isa/Minhas-Notas/tree/main/Mulher-Digital/Ciberseguranca)">
+    <img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)⬅_Voltar_para_%C3%8Dndice_de_Ciberseguran%C3%A7a-2D1B2E?style=for-the-badge&logo=github&logoColor=E8B4A0" />
+  </a>
+</div>
+
+<br>
+
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=100&section=footer)" width="100%" />
