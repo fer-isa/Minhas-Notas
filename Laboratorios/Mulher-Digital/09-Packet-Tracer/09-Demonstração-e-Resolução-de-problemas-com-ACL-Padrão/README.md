@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=220&section=header&text=ACL%20Traffic%20Filtering&fontSize=44&fontColor=FFFFFF&fontAlignY=35&desc=Diagn%C3%B3stico%20e%20Resolu%C3%A7%C3%A3o%20de%20ACL%20Padr%C3%A3o%20%7C%20Cisco%20Packet%20Tracer&descAlignY=55&descSize=18&descColor=58A6FF&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=ACL%20Traffic%20Filtering&fontSize=44&fontColor=FFFFFF&fontAlignY=35&desc=Diagn%C3%B3stico%20e%20Resolu%C3%A7%C3%A3o%20de%20ACL%20Padr%C3%A3o%20%7C%20SOC%20e%20Packet%20Tracer&descAlignY=55&descSize=18&descColor=E8B4A0&animation=fadeIn" width="100%" />
 
-<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Standard_ACL-161B22?style=for-the-badge&logo=shield&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/ICMP_Troubleshooting-161B22?style=for-the-badge&logo=wireshark&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Cisco_NetAcad-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Standard_ACL-2D1B2E?style=for-the-badge&logo=shield&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/ICMP_Troubleshooting-2D1B2E?style=for-the-badge&logo=wireshark&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/SOC_Fundamentals-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
 
 </div>
 
@@ -17,30 +17,19 @@ Investigar e restaurar a conectividade remota interrompida por uma **Lista de Co
 > **🛡️ Visão de Segurança (SOC):**  
 > Listas de Controle de Acesso (ACLs) representam a primeira linha de contenção em roteadores e firewalls de borda. Regras mal dimensionadas ou aplicadas na direção incorreta geram indisponibilidade de serviços legítimos (falso-positivo operacional) ou abrem brechas no perímetro. Compreender o fluxo de descarte e ler a ordem sequencial das regras é mandatório para análise de incidentes de rede.
 
-<h2>🔍 A Metodologia de Troubleshooting Aplicada</h2>
+---
 
-<p>Para identificar se o bloqueio ocorria por regra de segurança ou falha de conectividade básica, o problema foi investigado em 4 etapas estruturadas:</p>
+## 🔍 A Metodologia de Troubleshooting Aplicada
 
-<pre><code>[1. Delimitar Escopo]      --> O PC1 não alcança a rede local (LAN) ou apenas redes remotas (WAN)?
+Para identificar se o bloqueio ocorria por regra de segurança ou falha de conectividade básica, o problema foi investigado em 4 etapas estruturadas:
+
+```text
+[1. Delimitar Escopo]      --> O PC1 não alcança a rede local (LAN) ou apenas redes remotas (WAN)?
 [2. Inspeção de Políticas] --> Existem ACLs ativas bloqueando a rede de origem no gateway padrão?
 [3. Modo de Simulação]     --> O pacote é descartado no roteador de borda ou no host de destino?
-[4. Auditoria de Hosts]    --> IP, Máscara de Sub-rede e Gateway Padrão dos nós finais estão íntegros?</code></pre>
+[4. Auditoria de Hosts]    --> IP, Máscara de Sub-rede e Gateway Padrão dos nós finais estão íntegros?
 
-<hr>
-
-## 🧯 O Problema: Bloqueio de Tráfego Inter-Redes
-
-<details open>
-  <summary><b>❌ 1. Ponto de partida e comportamento anômalo (Clique para recolher)</b></summary>
-  <br>
-  <ul>
-    <li><b>Comportamento na LAN:</b> O <code>PC1</code> comunicava-se normalmente com <code>PC2</code> e <code>PC3</code>, atestando comutação correta de Camada 2 no switch local <code>S1</code>.</li>
-    <li><b>Falha de saída WAN:</b> Qualquer tentativa de ping originada no <code>PC1</code> com destino ao <code>PC4</code> ou ao <code>DNS Server</code> falhava com perda total de pacotes.</li>
-    <li><b>Hipótese diagnóstica:</b> Bloqueio intencional por filtro de pacotes ou descarte ativo no gateway da rede local (<code>R1</code>).</li>
-  </ul>
-</details>
-
----
+````
 
 ## 🛠️ A Solução: Investigação e Correção Passo a Passo
 
@@ -87,10 +76,10 @@ R1# copy running-config startup-config</code></pre>
 ---
 
 ## 💡 O Que Aprendi na Prática (Conceitos de Troubleshooting)
-* **ACL Padrão vs. Estendida:** As ACLs padrão avaliam unicamente o endereço IP de origem (`source IP`), devendo ser posicionadas estrategicamente o mais próximo possível do destino para evitar bloqueios colaterais em outras rotas válidas.
-* **Ordem de Processamento das Regras:** As ACLs processam as linhas em ordem sequencial (top-down). Ao encontrar a primeira correspondência (`match`), a ação (`permit` ou `deny`) é executada imediatamente, sem avaliar as regras seguintes.
-* **O "Implicit Deny" Invisível:** Toda ACL Cisco possui uma regra oculta implícita no final (`deny ip any any`). Se um pacote não casar com nenhuma instrução explícita de permissão, ele será descartado por padrão.
-* **Isolamento de Falhas com Modo Simulação:** Um `Request timed out` nem sempre é sinal de bloqueio ativo no firewall/roteador; pacotes descartados no nó de destino por erro de IP ou gateway ausente produzem exatamente o mesmo sintoma na estação de origem.
+- **ACL Padrão vs. Estendida:** As ACLs padrão avaliam unicamente o endereço IP de origem (`source IP`), devendo ser posicionadas estrategicamente o mais próximo possível do destino para evitar bloqueios colaterais em outras rotas válidas.
+- **Ordem de Processamento das Regras:** As ACLs processam as linhas em ordem sequencial (top-down). Ao encontrar a primeira correspondência (`match`), a ação (`permit` ou `deny`) é executada imediatamente, sem avaliar as regras seguintes.
+- **O "Implicit Deny" Invisível:** Toda ACL Cisco possui uma regra oculta implícita no final (`deny ip any any`). Se um pacote não casar com nenhuma instrução explícita de permissão, ele será descartado por padrão.
+- **Isolamento de Falhas com Modo Simulação:** Um `Request timed out` nem sempre é sinal de bloqueio ativo no firewall/roteador; pacotes descartados no nó de destino por erro de IP ou gateway ausente produzem exatamente o mesmo sintoma na estação de origem.
 
 ---
 
@@ -121,11 +110,11 @@ Ping statistics for 192.168.31.10:
   </div>
 </details>
 
-<hr>
+---
 
 <div align="center">
-  <a href="https://github.com/fer-isa/Minhas-Notas/tree/main/Mulher-Digital/Ciberseguranca">
-    <img src="https://img.shields.io/badge/⬅_Voltar_para_Índice_de_Cibersegurança-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" />
+  <a href="https://github.com/fer-isa/Minhas-Notas/tree/main/Laboratorios/Mulher-Digital">
+    <img src="https://img.shields.io/badge/⬅_Voltar_para_Laboratórios_Mulher_Digital-2D1B2E?style=for-the-badge&logo=github&logoColor=E8B4A0" />
   </a>
 </div>
 
@@ -133,6 +122,6 @@ Ping statistics for 192.168.31.10:
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=120&section=footer&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=120&section=footer&animation=fadeIn" width="100%" />
 
 </div>
