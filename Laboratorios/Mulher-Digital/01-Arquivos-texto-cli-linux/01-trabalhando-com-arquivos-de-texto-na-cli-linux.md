@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=220&section=header&text=Arquivos%20de%20Texto%20na%20CLI%20Linux&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=Editores%20CLI%2C%20Vari%C3%A1veis%20de%20Ambiente%20e%20Configura%C3%A7%C3%A3o%20de%20Servi%C3%A7os%20%7C%20Linux%20Admin%20SOC&descAlignY=55&descSize=15&descColor=58A6FF&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=Arquivos%20de%20Texto%20na%20CLI%20Linux&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=Editores%20CLI%2C%20Vari%C3%A1veis%20de%20Ambiente%20e%20Configura%C3%A7%C3%A3o%20de%20Servi%C3%A7os%20%7C%20Linux%20Admin%20SOC&descAlignY=55&descSize=15&descColor=E8B4A0&animation=fadeIn" width="100%" />
 
-<img src="https://img.shields.io/badge/Linux_LabVM-161B22?style=for-the-badge&logo=linux&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Cisco_NetAcad-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/GNU_nano-161B22?style=for-the-badge&logo=gnubash&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/NGINX-161B22?style=for-the-badge&logo=nginx&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/SOC_Fundamentals-161B22?style=for-the-badge&logo=shield&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/Linux_LabVM-2D1B2E?style=for-the-badge&logo=linux&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Cisco_NetAcad-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/GNU_nano-2D1B2E?style=for-the-badge&logo=gnubash&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/NGINX-2D1B2E?style=for-the-badge&logo=nginx&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/SOC_Fundamentals-2D1B2E?style=for-the-badge&logo=shield&logoColor=E8B4A0" />
 
 </div>
 
@@ -50,7 +50,7 @@ Dominar a manipulação de arquivos de texto e arquivos de configuração no amb
   <br>
   <ul>
     <li><b>Criação de Documento:</b> Criação e manipulação do arquivo <code>space.txt</code> via redirecionamento de stream e abertura nos editores de texto.</li>
-    <li><b>Comportamento em Primeiro Plano:</b> Ao invocar <code>scite space.txt</code> diretamente no terminal sem o operador de background (<code>&</code>), o prompt fica retido até que a aplicação gráfica seja finalizada.</li>
+    <li><b>Comportamento em Primeiro Plano:</b> Ao invocar <code>scite space.txt</code> diretamente no terminal sem o operador de background (<code>&amp;</code>), o prompt fica retido até que a aplicação gráfica seja finalizada.</li>
     <li><b>Inspeção via nano:</b> Validação do indicador de quebra de linha visual representada pelo caractere <code>$</code> quando linhas longas ultrapassam as dimensões horizontais da janela do console.</li>
   </ul>
 </details>
@@ -91,9 +91,9 @@ Dominar a manipulação de arquivos de texto e arquivos de configuração no amb
 ---
 
 ## 💡 O Que Aprendi na Prática (Conceitos Técnicos)
-* **Arquivos de Configuração como Base do Sistema:** Entender que o comportamento de daemons, servidores web e ferramentas de análise no Linux depende unicamente da leitura de arquivos de texto torna a depuração e o hardening muito mais diretos e auditáveis.
-* **Agilidade com Editores CLI:** O domínio do `nano` e a compreensão de atalhos e numeração de linhas aceleram a modificação de arquivos de regras (como Snort, Suricata e iptables) em cenários de resposta a incidentes.
-* **Segregação de Permissões e Segurança de Arquivos:** Manter configurações de sistema restritas a `/etc` e sob posse do usuário `root` protege os serviços contra modificações acidentais ou maliciosas executadas por contas não privilegiadas.
+- **Arquivos de Configuração como Base do Sistema:** Entender que o comportamento de daemons, servidores web e ferramentas de análise no Linux depende unicamente da leitura de arquivos de texto torna a depuração e o hardening muito mais diretos e auditáveis.
+- **Agilidade com Editores CLI:** O domínio do `nano` e a compreensão de atalhos e numeração de linhas aceleram a modificação de arquivos de regras (como Snort, Suricata e iptables) em cenários de resposta a incidentes.
+- **Segregação de Permissões e Segurança de Arquivos:** Manter configurações de sistema restritas a `/etc` e sob posse do usuário `root` protege os serviços contra modificações acidentais ou maliciosas executadas por contas não privilegiadas.
 
 ---
 
@@ -103,7 +103,7 @@ Dominar a manipulação de arquivos de texto e arquivos de configuração no amb
   <summary><b>1. Validação de Binários e Abertura em Background do SciTE (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <img width="600" alt="Evidência 1 - Verificação do SciTE e Usuário cisco"<img width="552" height="530" src="https://github.com/user-attachments/assets/c11d77bd-ef57-4c1b-8e25-471776189217" />
+    <img width="600" alt="Evidência 1 - Verificação do SciTE e Usuário cisco" src="https://github.com/user-attachments/assets/c11d77bd-ef57-4c1b-8e25-471776189217" />
     <p><i>Execução de <code>which scite</code>, lançamento em background e conferência do usuário <code>cisco</code> e diretório <code>/home/cisco</code>.</i></p>
   </div>
 </details>
@@ -112,7 +112,7 @@ Dominar a manipulação de arquivos de texto e arquivos de configuração no amb
   <summary><b>2. Edição de Linha de Comando com GNU nano (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <img width="700" alt="Evidência 2 - Edição no GNU nano"  src="https://github.com/user-attachments/assets/d1280468-fd08-4fa2-8e9a-3032384a2a83" />
+    <img width="700" alt="Evidência 2 - Edição no GNU nano" src="https://github.com/user-attachments/assets/d1280468-fd08-4fa2-8e9a-3032384a2a83" />
     <p><i>Documento <code>space.txt</code> aberto no editor <b>GNU nano 6.2</b> demonstrando os comandos de controle pelo teclado no rodapé.</i></p>
   </div>
 </details>
@@ -130,7 +130,7 @@ Dominar a manipulação de arquivos de texto e arquivos de configuração no amb
   <summary><b>4. Customização da Variável de Prompt PS1 (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <img width="750" alt="Evidência 4 - Configuração do PS1 no nano"  src="https://github.com/user-attachments/assets/757ecc75-46c4-41a5-912a-82ad3244e9bf" />
+    <img width="750" alt="Evidência 4 - Configuração do PS1 no nano" src="https://github.com/user-attachments/assets/757ecc75-46c4-41a5-912a-82ad3244e9bf" />
     <p><i>Edição do arquivo <code>.bashrc</code> inserindo a string de formatação com código de cor ANSI para vermelho (<code>31m</code>).</i></p>
   </div>
 </details>
@@ -139,7 +139,7 @@ Dominar a manipulação de arquivos de texto e arquivos de configuração no amb
   <summary><b>5. Recarregamento do Shell e Validação do Prompt Vermelho (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <img width="500" alt="Evidência 5 - Prompt com Cor Alterada"  src="https://github.com/user-attachments/assets/3d032ba3-c5f2-47fd-b021-9d2e76b8b81f" />
+    <img width="500" alt="Evidência 5 - Prompt com Cor Alterada" src="https://github.com/user-attachments/assets/3d032ba3-c5f2-47fd-b021-9d2e76b8b81f" />
     <p><i>Invocação do comando <code>bash</code> carregando a nova sessão com o prompt colorido em vermelho.</i></p>
   </div>
 </details>
@@ -148,7 +148,7 @@ Dominar a manipulação de arquivos de texto e arquivos de configuração no amb
   <summary><b>6. Configuração Administrativa do NGINX (/etc/nginx) (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <img width="750" alt="Evidência 6 - Edição do custom_server.conf"  src="https://github.com/user-attachments/assets/49bc2951-8145-4c5f-9b6a-5459c2d28892" />
+    <img width="750" alt="Evidência 6 - Edição do custom_server.conf" src="https://github.com/user-attachments/assets/49bc2951-8145-4c5f-9b6a-5459c2d28892" />
     <p><i>Ajuste da porta <code>listen 8080;</code> e DocumentRoot <code>/usr/share/nginx/html/text_ed_lab/;</code> no nano com numeração de linha.</i></p>
   </div>
 </details>
@@ -157,7 +157,7 @@ Dominar a manipulação de arquivos de texto e arquivos de configuração no amb
   <summary><b>7. Inicialização e Teste do Serviço Web no Firefox (Clique para recolher)</b></summary>
   <br>
   <div align="center">
-    <img width="750" alt="Evidência 7 - Página do NGINX em 127.0.0.1:8080"  src="https://github.com/user-attachments/assets/f97dd7ab-bad4-4f13-8dc8-2ea368593433" />
+    <img width="750" alt="Evidência 7 - Página do NGINX em 127.0.0.1:8080" src="https://github.com/user-attachments/assets/f97dd7ab-bad4-4f13-8dc8-2ea368593433" />
     <p><i>Carregamento com sucesso da página de confirmação no navegador através de <code>http://127.0.0.1:8080</code>.</i></p>
   </div>
 </details>
@@ -174,7 +174,7 @@ Dominar a manipulação de arquivos de texto e arquivos de configuração no amb
 ---
 
 ## 📚 Referência Técnica: Roteiro Oficial do Laboratório (Cisco NetAcad)
-> ℹ️ Esta secção resume o guião oficial "Laboratório - Trabalhando com arquivos de texto na CLI" e serve como **referência técnica**, não como relato do que foi executado.
+> ℹ️ Esta seção resume o roteiro oficial "Laboratório - Trabalhando com arquivos de texto na CLI" e serve como **referência técnica**, não como relato do que foi executado.
 
 <details>
   <summary><b>📋 Resumo do Roteiro Oficial (Clique para expandir)</b></summary>
@@ -182,7 +182,7 @@ Dominar a manipulação de arquivos de texto e arquivos de configuração no amb
   <ul>
     <li><b>Parte 1: Editores Gráficos de Texto:</b> Uso do SciTE via interface e terminal, comportamento de processos em primeiro plano e filtros de extensões.</li>
     <li><b>Parte 2: Editores de texto de linha de comando:</b> Navegação, salvamento e fechamento de arquivos no GNU nano através de comandos de teclado.</li>
-    <li><b>Parte 3: Trabalhando com Arquivos de Configuração:</b> Localização de arquivos de usuário (`~/.bashrc`) e de sistema (`/etc/nginx`), modificação de variáveis de ambiente e subida de serviço web em porta customizada.</li>
+    <li><b>Parte 3: Trabalhando com Arquivos de Configuração:</b> Localização de arquivos de usuário (<code>~/.bashrc</code>) e de sistema (<code>/etc/nginx</code>), modificação de variáveis de ambiente e subida de serviço web em porta customizada.</li>
   </ul>
 </details>
 
@@ -212,14 +212,10 @@ Dominar a manipulação de arquivos de texto e arquivos de configuração no amb
 
 <div align="center">
   <a href="https://github.com/fer-isa/Minhas-Notas/tree/main/Mulher-Digital/Ciberseguranca">
-    <img src="https://img.shields.io/badge/⬅_Voltar_para_Índice_de_Cibersegurança-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" />
+    <img src="https://img.shields.io/badge/⬅_Voltar_para_%C3%8Dndice_de_Ciberseguran%C3%A7a-2D1B2E?style=for-the-badge&logo=github&logoColor=E8B4A0" />
   </a>
 </div>
 
 <br>
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=120&section=footer&animation=fadeIn" width="100%" />
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=100&section=footer" width="100%" />
