@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=220&section=header&text=Monitoramento%20com%20Gerenciador%20de%20Tarefas&fontSize=34&fontColor=FFFFFF&fontAlignY=35&desc=Processos%2C%20Servi%C3%A7os%2C%20M%C3%A9tricas%20de%20Hardware%20e%20Triagem%20de%20Endpoints&descAlignY=55&descSize=15&descColor=58A6FF&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=Monitoramento%20com%20Gerenciador%20de%20Tarefas&fontSize=34&fontColor=FFFFFF&fontAlignY=35&desc=Processos%2C%20Servi%C3%A7os%2C%20M%C3%A9tricas%20de%20Hardware%20%7C%20NOC%20e%20SOC&descAlignY=55&descSize=15&descColor=E8B4A0&animation=fadeIn" width="100%" />
 
-<img src="https://img.shields.io/badge/Windows_11-161B22?style=for-the-badge&logo=windows11&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Cisco_NetAcad-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Endpoint_Triage-161B22?style=for-the-badge&logo=target&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Process_Auditing-161B22?style=for-the-badge&logo=speedtest&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/SOC_Fundamentals-161B22?style=for-the-badge&logo=shield&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/Windows_11-2D1B2E?style=for-the-badge&logo=windows11&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Cisco_NetAcad-2D1B2E?style=for-the-badge&logo=cisco&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Endpoint_Triage-2D1B2E?style=for-the-badge&logo=target&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/Process_Auditing-2D1B2E?style=for-the-badge&logo=speedtest&logoColor=E8B4A0" />
+<img src="https://img.shields.io/badge/NOC_e_SOC-2D1B2E?style=for-the-badge&logo=shield&logoColor=E8B4A0" />
 
 </div>
 
@@ -17,12 +17,12 @@
 Quando um computador apresenta lentidão repentina, instabilidade de sistema ou indícios de infecção após execução de arquivos não autorizados, o **Gerenciador de Tarefas** é a primeira ferramenta nativa acionada para diagnosticar o que está operando nos bastidores do Windows.
 
 Neste laboratório, o foco foi inspecionar o ecossistema do Windows 11 de forma prática e detalhada:
-* **Mapeamento de Processos Ativos:** Identificação do consumo em tempo real de cada aplicação sobre o processador (CPU) e memória RAM.
-* **Inspeção de Serviços do Sistema:** Auditoria das rotinas que executam em segundo plano sem janela visível, validando quais processos são componentes nativos e quais podem representar comportamento anômalo.
-* **Controle e Encerramento Forçado:** Localização de tarefas travadas ou processos suspeitos com finalização imediata para restabelecimento da máquina.
-* **Métricas de Desempenho:** Interpretação direta dos gráficos de hardware para distinguir gargalos operacionais normais de vazamentos de memória ou atividade maliciosa.
+- **Mapeamento de Processos Ativos:** Identificação do consumo em tempo real de cada aplicação sobre o processador (CPU) e memória RAM.
+- **Inspeção de Serviços do Sistema:** Auditoria das rotinas que executam em segundo plano sem janela visível, validando quais processos são componentes nativos e quais podem representar comportamento anômalo.
+- **Controle e Encerramento Forçado:** Localização de tarefas travadas ou processos suspeitos com finalização imediata para restabelecimento da máquina.
+- **Métricas de Desempenho:** Interpretação direta dos gráficos de hardware para distinguir gargalos operacionais normais de vazamentos de memória ou atividade maliciosa.
 
-> **🛡️ Importância na Rotina de SOC e Suporte a Incidentes:**  
+> **🛡️ Importância na Rotina de SOC e Monitoramento (NOC):**  
 > Antes de aplicar ferramentas pesadas de análise forense, a triagem no endpoint requer agilidade. Se um processo oculto consumir volume excessivo de hardware ou utilizar nomes semelhantes aos binários originais do sistema, o Gerenciador de Tarefas permite validar o caminho do executável na pasta protegida `System32`, conferir seu PID e cortar a execução de forma cirúrgica.
 
 ---
@@ -60,9 +60,9 @@ Neste laboratório, o foco foi inspecionar o ecossistema do Windows 11 de forma 
 ---
 
 ## 💡 O Que Aprendi na Prática
-* **Diferenciação entre Camadas do Sistema:** Aplicativos possuem interface e interação com o usuário; processos em segundo plano oferecem sustentação a essas tarefas; e serviços gerenciam conexões de rede, controles de segurança e rotinas de baixo nível de forma contínua.
-* **Identificação de Falsos Processos:** Conhecer os executáveis originais do Windows (como `conhost.exe`, `svchost.exe` e `System`) e seus diretórios autênticos é o primeiro passo para flagrar ameaças que usam nomes parecidos para tentar se esconder de analistas.
-* **Diagnóstico Assertivo de Lentidão:** Avaliar memória em porcentagem (%) traz velocidade na hora de responder se uma lentidão decorre de um aplicativo mal programado consumindo memória sem liberar (*memory leak*) ou se a estação simplesmente atingiu a capacidade máxima de hardware.
+- **Diferenciação entre Camadas do Sistema:** Aplicativos possuem interface e interação com o usuário; processos em segundo plano oferecem sustentação a essas tarefas; e serviços gerenciam conexões de rede, controles de segurança e rotinas de baixo nível de forma contínua.
+- **Identificação de Falsos Processos:** Conhecer os executáveis originais do Windows (como `conhost.exe`, `svchost.exe` e `System`) e seus diretórios autênticos é o primeiro passo para flagrar ameaças que usam nomes parecidos para tentar se esconder de analistas.
+- **Diagnóstico Assertivo de Lentidão:** Avaliar memória em porcentagem (%) traz velocidade na hora de responder se uma lentidão decorre de um aplicativo mal programado consumindo memória sem liberar (*memory leak*) ou se a estação simplesmente atingiu a capacidade máxima de hardware.
 
 ---
 
@@ -132,7 +132,7 @@ Neste laboratório, o foco foi inspecionar o ecossistema do Windows 11 de forma 
 
 <div align="center">
   <a href="https://github.com/fer-isa/Minhas-Notas/tree/main/Mulher-Digital/Ciberseguranca">
-    <img src="https://img.shields.io/badge/⬅_Voltar_para_Índice_de_Cibersegurança-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" />
+    <img src="https://img.shields.io/badge/⬅_Voltar_para_Índice_de_Cibersegurança-2D1B2E?style=for-the-badge&logo=github&logoColor=E8B4A0" />
   </a>
 </div>
 
@@ -140,6 +140,6 @@ Neste laboratório, o foco foi inspecionar o ecossistema do Windows 11 de forma 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=120&section=footer&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=120&section=footer&animation=fadeIn" width="100%" />
 
 </div>
